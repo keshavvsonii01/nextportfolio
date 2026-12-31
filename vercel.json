@@ -7,6 +7,13 @@
   },
   "routes": [
     {
+      "src": "/codesync",
+      "status": 307,
+      "headers": {
+        "Location": "https://codesync--codesync--hd9bgjsqs2p7.code.run/"
+      }
+    },
+    {
       "src": "/(.*)",
       "dest": "/$1"
     }
